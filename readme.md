@@ -44,13 +44,13 @@ npm start
 
 Abra o terminal e faça os seguintes comandos:
 
-2. Para acessar a pasta
+1. Para acessar a pasta
 
 ```bash
 cd api
 ```
 
-3. Para instalar as dependências
+2. Para instalar as dependências
 
 ```bash
 npm install
