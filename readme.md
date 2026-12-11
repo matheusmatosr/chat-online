@@ -1,10 +1,17 @@
 ## Chat: troca de mensagens entre usuários online.
 
 Chat entre multiplos usuários, com possibilidade de:
-- Envio e recebimento de mensagem.
+- Salas temáticas (Geral, Tecnologia, Games, Música e Aleatório).
+- Envio e recebimento de mensagem em tempo real.
 - Deletar e Editar mensagem.
-- Notificação de mensagens
-- Amazenamento do histórico das mensagens.
+- Reações com emoji e seletor de emojis.
+- Lista de usuários online por sala e indicador de "digitando...".
+- Avisos de entrada e saída nas salas.
+- Notificação de mensagens (contador de não lidas por sala, título da aba e som).
+- Armazenamento do histórico das mensagens por sala.
+- Perfil com nome e cor do avatar.
+
+![Tela do Chat Online](docs/screenshot.png)
 
 
 ### 🖥️ Instalação
